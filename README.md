@@ -6,7 +6,7 @@
 
 - 📷 I like to contribute to Unsplash catalog of open source photos. You can find my work [here](https://unsplash.com/it/@giacomofolli)
 
-- 🌱 I’m currently learning Rust <br>
+- 🌱 I’m currently learning Golang <br>
 
 - ✍ Sometimes I write on [paco.bearblog.dev](https://paco.bearblog.dev/)<br>
 
