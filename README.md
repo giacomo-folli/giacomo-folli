@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning Golang, solving the [Advent of Code](https://adventofcode.com) challenges with it <br>
 
-- ✍ Sometimes I write on [paco.bearblog.dev](https://paco.bearblog.dev/)<br>
+- ✍ Portfolio and other stuff at [giacomofolli.com](https://www.giacomofolli.com)<br>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">  
